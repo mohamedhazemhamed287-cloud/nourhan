@@ -1,0 +1,6 @@
+{
+  "name": "إلى نورهان — رسالة حب",
+  "description": "تجربة رومانسية سينمائية ورسالة حب تفاعلية مهداة إلى نورهان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
